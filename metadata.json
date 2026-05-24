@@ -1,0 +1,6 @@
+{
+  "name": "SmartFund",
+  "description": "An AI-powered investor funding marketplace and prop trading platform connecting skilled traders with investor capital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
